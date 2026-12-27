@@ -1,28 +1,29 @@
-# Hi there, I'm Ahmet 👋
+# Hi, I'm Ahmet Çöl
 
-🛡️ **Information Security Technology Student** at Gazi University  
-🎯 Focused on **Blue Team Operations, Threat Detection & Honeypot Architectures**
+**Information Security Technology student at Gazi University**, focused on blue team work: threat detection, honeypots and malware analysis.
 
----
+📍 Ankara, Türkiye · 🎓 Graduating June 2027
+🔎 **Looking for a Spring 2027 internship in cybersecurity or networking (Ankara, 4 days a week)**
 
-### 🔍 What I Do
-- 🛡️ Developing defensive security mechanisms and real-time SOC monitoring tools.
-- 🐍 Writing security tools & web applications using **Python, Flask, and Streamlit**.
-- 🐧 Working with Linux environments, network protocols, and packet analysis.
-- 🎯 Practicing hands-on web exploitation & mitigation strategies (PortSwigger, CTFs).
+## Security projects
 
----
+| Project | What it does | Built with |
+|---|---|---|
+| **[Dosya Kalkanı](https://github.com/AhmetCol11/dosya-kalkani)** | Checks downloaded files for signs of malware and outgoing files for personal data. Runs locally and monitors the Downloads folder for changes. | Python, Flask, YARA, Microsoft Defender |
+| **[SentinelTrap-Web](https://github.com/AhmetCol11/sentineltrap-web)** | Web honeypot that logs SQL injection, XSS and path traversal attempts, with a live monitoring dashboard. | Python, Flask, Streamlit, Docker |
+| **[MemGuard XAI](https://github.com/AhmetCol11/malmem-xai-detection)** | Detects malware from memory-dump features (CIC-MalMem-2022) and explains each decision. Team project with Selim Şahin. | XGBoost, LightGBM, SHAP |
 
-### 🛠️ Tech Stack & Tools
-- **Languages:** Python, C#, SQL, Bash, HTML/CSS
-- **Frameworks & Libraries:** Flask, Streamlit, Pandas, SQLAlchemy
-- **Security & Analysis:** Honeypot Systems, Burp Suite, Network/Traffic Monitoring
-- **Environments:** Linux (Ubuntu, Mint), Git & GitHub, Docker
+## Other projects
 
----
+- **[TrustFleet](https://github.com/AhmetCol11/-Trust-fleet):** driver safety and panic button prototype for bus fleets (course project)
+- **[Video Editör](https://github.com/AhmetCol11/VE-video-editor):** offline video editor with automatic subtitles, written in TypeScript
+- **[Şarkı Atölyesi](https://github.com/AhmetCol11/ME-sarki-atolyesi):** local interface for generating and editing Turkish songs with ACE-Step
 
-### 📌 Featured Projects
-- **[SentinelTrap-Web](https://github.com/AhmetCol11/sentineltrap-web):** Flask-based web honeypot capturing SQLi, XSS, and Path Traversal attacks with a real-time Streamlit SOC monitoring dashboard.
-- **[-Trust-fleet](https://github.com/AhmetCol11/-Trust-fleet):** Driver safety and emergency panic button management system.
+## Tools I use
 
----
+- **Languages:** Python, C#, SQL, Bash
+- **Security:** YARA, Burp Suite, Cisco Packet Tracer
+- **Web and data:** Flask, Streamlit, SQLAlchemy, Pandas
+- **Environment:** Linux (Ubuntu, Mint), Docker, VMware, Git
+
+Currently practicing web security on PortSwigger labs and CTFs.
