@@ -3,7 +3,7 @@
 **Information Security Technology student at Gazi University**, focused on blue team work: threat detection, honeypots and malware analysis.
 
 📍 Ankara, Türkiye · 🎓 Graduating June 2027
-🔎 **Looking for a Spring 2027 internship in cybersecurity or networking (Ankara, 4 days a week)**
+
 
 ## Security projects
 
